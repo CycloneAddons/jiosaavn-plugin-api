@@ -7,7 +7,7 @@ This is a simple Node.js API that allows you to search for tracks, artists, albu
 ## 🚀 Getting Started
 
 - `npm i`
-
+c
 - `npm run dev`
 
 # API Endpoints
